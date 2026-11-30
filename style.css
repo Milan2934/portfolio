@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: 'Fauna Pro Demo';
+  src: url('fonts/Fauna\ Pro\ -\ Regular\ Demo.otf');
+}
+
+body {
+    margin: 0;
+
+    overflow-x: hidden;
+    overflow-y: hidden;
+
+    background-color: black;
+    font-family: 'Fauna Pro Demo';
+}
+
+section {
+    width: auto;
+    height: 100vh;
+
+    overflow: hidden;
+}
+
+.home .logo {
+    position: relative;
+    height: 400px;
+    padding: 10px;
+
+    z-index: 999;
+}
+
+.logo-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.logo-container .logo {
+  position: absolute;
+  height: 400px;
+  will-change: transform;
+}
+
+.logo1 { top: 5%;  animation: schuifNaarLinks2 8s linear infinite; }
+.logo2 { top: 5%; animation: schuifNaarLinks2 8s linear infinite; animation-delay: calc(8s / -3);}
+.logo3 { top: 5%; animation: schuifNaarLinks2 8s linear infinite; animation-delay: calc(8s / -3 * 2);}
+
+@keyframes schuifNaarLinks2 {
+from { transform: translate3d(100vw, 0, 0); }
+  to   { transform: translate3d(-100%, 0, 0); }
+}
+
+.lijnen-container {
+  position: absolute;
+  top: 10%;
+  left: 0; 
+  height: 100vh;
+  width: 100%;
+  animation: schuifNaarLinks 5s linear infinite;
+  will-change: transform;
+}
+
+.lijnen-container img {
+  position: absolute;
+  width: 45vw;
+  height: auto;
+}
+
+@keyframes schuifNaarLinks {
+  from {
+        transform: translateX(100vw);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.lijn1 { position: absolute; width: 45%; top: 8%;    left: 52%; }
+.lijn2 { position: absolute; width: 45%; top: 17%;   left: 36%; }
+.lijn3 { position: absolute; width: 45%; top: 26.5%; left: 23%; }
+.lijn4 { position: absolute; width: 45%; top: 34%;   left: 46%; }
+
+.home h1 {
+    position: absolute;
+    bottom: 25%;
+    left: 0;
+    width: 100%;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    color: greenyellow;
+    font-size: 70px;
+    font-weight: 1000;
+}
+
+.home .home-p {
+    position: absolute;
+    bottom: 5%;
+    width: 100%;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column
+}
+
+.home p{
+    color: greenyellow;
+    font-size: 15px;
+    font-weight: 1000;
+}
+
