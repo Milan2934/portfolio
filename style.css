@@ -123,6 +123,16 @@ section {
     font-weight: 1000;
 }
 
+.arrow-container img {
+  position: absolute;
+  bottom: 6%;
+  right: 2%;
+}
+
+.arrow-container img {
+  height: 90px;
+}
+
 .about-skills {
   width: 100%;
   height: 100vh;
