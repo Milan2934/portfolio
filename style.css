@@ -88,36 +88,6 @@ section {
   to   { transform: translateX(-50%); }
 }
 
-.lijnen-container {
-  position: absolute;
-  top: 10%;
-  left: 0; 
-  height: 100vh;
-  width: 100%;
-  animation: schuifNaarLinks 5s linear infinite;
-  will-change: transform;
-}
-
-.lijnen-container img {
-  position: absolute;
-  width: 45vw;
-  height: auto;
-}
-
-@keyframes schuifNaarLinks {
-  from {
-        transform: translateX(100vw);
-    }
-    to {
-        transform: translateX(-100%);
-    }
-}
-
-.lijn1 { position: absolute; width: 45%; top: 8%;    left: 52%; }
-.lijn2 { position: absolute; width: 45%; top: 17%;   left: 36%; }
-.lijn3 { position: absolute; width: 45%; top: 26.5%; left: 23%; }
-.lijn4 { position: absolute; width: 45%; top: 34%;   left: 46%; }
-
 .home h1 {
     position: absolute;
     bottom: 25%;
