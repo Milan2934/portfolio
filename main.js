@@ -21,3 +21,19 @@ function TrackCursor(event) {
 		`translate(${event.clientX - w/2}px, ${event.clientY - h/2}px)`;
 }
 
+document.querySelectorAll('.titel').forEach(element => {
+  element.innerHTML = element.textContent
+    .split('')
+    .map(letter => `<span class="letter">${letter === ' ' ? '&nbsp;' : letter}</span>`)
+    .join('');
+});
+
+document.querySelectorAll('.letter').forEach(letter => {
+  letter.addEventListener('mouseenter', () => {
+    letter.classList.add('pop');
+  });
+
+  letter.addEventListener('animationend', () => {
+    letter.classList.remove('pop');
+  });
+});

@@ -24,6 +24,7 @@ body {
 	top: 0;
 	left: 0;
   z-index: 99999;
+  pointer-events: none;
 	display: none;
 }
 
@@ -97,9 +98,24 @@ section {
 
     display: flex;
     justify-content: center;
-    color: greenyellow;
+    color: rgb(255, 255, 255);
     font-size: 70px;
     font-weight: 1000;
+}
+
+.letter {
+  display: inline-block;
+  padding: 0 4px;
+}
+
+.letter.pop {
+  animation: pop 0.4s;
+}
+
+@keyframes pop {
+  0%   { transform: translateY(0) scale(1);        color: #fff; }
+  50%  { transform: translateY(-30px) scale(1.2);  color: greenyellow; }
+  100% { transform: translateY(0) scale(1);        color: #fff; }
 }
 
 .home .home-p {
@@ -115,7 +131,7 @@ section {
 }
 
 .home p{
-    color: greenyellow;
+    color: rgb(255, 255, 255);
     font-size: 15px;
     font-weight: 1000;
 }
@@ -127,7 +143,7 @@ section {
 }
 
 .arrow-container img {
-  height: 90px;
+  height: 60px;
 }
 
 .about-skills {
