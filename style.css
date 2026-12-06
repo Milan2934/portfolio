@@ -10,12 +10,39 @@
 
 body {
     margin: 0;
+    cursor: none;
 
     overflow-x: hidden;
     overflow-y: auto;
 
-    background-color: black;
+    background-color: rgb(0, 0, 0);
     font-family: 'Fauna Pro Demo';
+}
+
+.custom-cursor {
+	position: fixed;
+	top: 0;
+	left: 0;
+  z-index: 99999;
+	display: none;
+}
+
+.site-wide {
+	width: 35px;
+	height: 35px;
+	border-radius: 50%;
+	border: 2px solid white;
+}
+
+.site-wide .pointer {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 25px;
+	height: 25px;
+	border-radius: 50%;
+	background-color: white;
 }
 
 section {
